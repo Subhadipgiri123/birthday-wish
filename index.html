@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#090719">
+    <title>Happy Birthday, Subhadip ✨</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="stars"></canvas>
+    <div class="aurora aurora-one"></div>
+    <div class="aurora aurora-two"></div>
+    <div id="confetti-layer"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#"><span class="brand-mark">✦</span> A LITTLE MAGIC</a>
+        <div class="top-actions">
+            <button class="icon-btn" id="musicBtn" aria-label="Toggle birthday music" title="Music">♫ <span
+                    id="musicLabel">Music off</span></button>
+            <button class="icon-btn" id="sparkBtn" title="More sparkle">✧</button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero section">
+            <div class="eyebrow"><span class="pulse-dot"></span> TODAY IS ALL ABOUT YOU</div>
+            <h1>Happy Birthday,<br><span class="gradient-name">MAMPI</span><span class="gold-star">✦</span></h1>
+            <p class="hero-copy">A day as special as you are. Here's a little corner of the universe, made just to
+                celebrate you.</p>
+            <div class="hero-buttons">
+                <button class="primary-btn" id="startBtn">Let the magic begin <span>↗</span></button>
+                <a class="text-link" href="#surprise">Explore your surprise ↓</a>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+                <div class="moon">✦</div>
+                <div class="floating-balloon balloon-a"></div>
+                <div class="floating-balloon balloon-b"></div>
+                <div class="mini-spark s1">✧</div>
+                <div class="mini-spark s2">✦</div>
+                <div class="mini-spark s3">✧</div>
+                <div class="glass-number">01 <small>/ A SPECIAL DAY</small></div>
+            </div>
+            <div class="scroll-hint"><span></span> SCROLL TO DISCOVER</div>
+        </section>
+
+        <section class="section memory-section" id="surprise">
+            <div class="section-heading">
+                <div class="eyebrow">MADE WITH GOOD VIBES</div>
+                <h2>One day. <em>Infinite</em> memories.</h2>
+                <p>Wishing you a year filled with big wins, peaceful moments and unforgettable adventures.</p>
+            </div>
+            <div class="feature-grid">
+                <article class="feature-card card-glow">
+                    <div class="feature-icon">🌟</div><span class="card-index">01</span>
+                    <h3>Dream boldly</h3>
+                    <p>May every goal feel closer and every new beginning bring something amazing.</p>
+                </article>
+                <article class="feature-card card-glow">
+                    <div class="feature-icon">🥂</div><span class="card-index">02</span>
+                    <h3>Celebrate often</h3>
+                    <p>More laughter, more good people, more reasons to smile every single day.</p>
+                </article>
+                <article class="feature-card card-glow">
+                    <div class="feature-icon">🚀</div><span class="card-index">03</span>
+                    <h3>Keep shining</h3>
+                    <p>Keep being your brilliant self. Your next chapter is going to be legendary.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section gift-section">
+            <div class="gift-copy">
+                <div class="eyebrow">A LITTLE SOMETHING FOR YOU</div>
+                <h2>There's a gift<br>waiting <em>inside.</em></h2>
+                <p>Not wrapped in paper. Wrapped in a whole lot of love and good wishes.</p>
+                <button class="outline-btn" id="openGift">Open your gift <span>✧</span></button>
+            </div>
+            <button class="gift-box" id="giftBox" aria-label="Open the birthday gift">
+                <span class="gift-lid"></span><span class="gift-ribbon-v"></span><span class="gift-ribbon-h"></span>
+                <span class="gift-bow">∞</span><span class="gift-label">FOR YOU</span>
+            </button>
+            <div class="gift-message" id="giftMessage" aria-live="polite">
+                <button class="close-message" id="closeGift" aria-label="Close">×</button>
+                <div class="message-icon">💌</div>
+                <div class="eyebrow">A NOTE FOR SUBHADIP</div>
+                <h3>You deserve the very best.</h3>
+                <p>May your days be bright, your worries be light, and your future be full of beautiful surprises. Never
+                    stop believing in yourself. Happy Birthday! ❤️</p>
+                <div class="signature">With warm wishes <span>✦</span></div>
+            </div>
+        </section>
+
+        <section class="section cake-section">
+            <div class="section-heading">
+                <div class="eyebrow">MAKE A WISH</div>
+                <h2>A wish for your <em>next chapter.</em></h2>
+                <p>Tap the candle to blow it out and send your wish into the universe.</p>
+            </div>
+            <div class="cake-wrap">
+                <div class="candle-area">
+                    <div class="flame" id="flame"></div><button class="candle" id="candle"
+                        aria-label="Blow out candle"></button>
+                </div>
+                <div class="cake-top"></div>
+                <div class="cake-layer layer-one"></div>
+                <div class="cake-layer layer-two"></div>
+                <div class="cake-plate"></div>
+                <div class="cake-sprinkles">✦　·　✧　·　✦</div>
+            </div>
+            <p class="wish-status" id="wishStatus">Your wish is just one tap away ✨</p>
+        </section>
+
+        <section class="section photo-section">
+            <div class="photo-card">
+                <div class="photo-frame" id="photoFrame">
+                    <div class="photo-placeholder"><span>✦</span><strong>Your favourite photo goes
+                            here</strong><small>Make this page even more personal</small></div><img id="photoPreview"
+                        alt="Birthday memory" hidden>
+                </div>
+                <div class="photo-info">
+                    <div class="eyebrow">YOUR MOMENT</div>
+                    <h2>Keep this memory <em>close.</em></h2>
+                    <p>Add a favourite photo to make this birthday page yours. The photo stays on your device.</p><label
+                        class="upload-btn" for="photoInput">＋ Add a photo</label><input id="photoInput" type="file"
+                        accept="image/*" hidden>
+                </div>
+            </div>
+        </section>
+
+        <section class="finale section">
+            <div class="finale-stars">✦　✧　✦　✧　✦</div>
+            <div class="eyebrow">ONE LAST THING</div>
+            <h2>May this year be<br><em>your best one yet.</em></h2>
+            <p>Keep smiling. Keep growing. Keep being YOU.</p>
+            <button class="primary-btn" id="celebrateBtn">Celebrate again <span>✦</span></button>
+            <div class="final-name">SUBHADIP <span>•</span> BIRTHDAY EDITION</div>
+        </section>
+    </main>
+
+    <footer><span>CRAFTED WITH ♥ FOR SUBHADIP</span><span>MAKE A WISH. MAKE IT HAPPEN.</span></footer>
+    <div class="toast" id="toast">A little more birthday magic ✨</div>
+    <script src="script.js"></script>
+</body>
+
+</html>
